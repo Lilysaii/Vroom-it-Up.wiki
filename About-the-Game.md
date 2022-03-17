@@ -10,4 +10,4 @@ This project is included in the following studios:
 
 Incidents:
 - 06/03/22
-After being added to the "CRAZY COOL JOYSTICKS" Studio, the owner noticed that the project was also in another studio that pretended to be the real studio, it was made by user lukecomputer and it is unknown why lukecomputer created the studio.## ### # ## ### # 
+After being added to the "CRAZY COOL JOYSTICKS" Studio, the owner noticed that the project was also in another studio that pretended to be the real studio, it was made by user lukecomputer and it is unknown why lukecomputer created the studio.
